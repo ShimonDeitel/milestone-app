@@ -1,0 +1,26 @@
+{
+  "categories": [
+    { "name": "Birth",      "symbol": "figure.child" },
+    { "name": "Education",  "symbol": "graduationcap.fill" },
+    { "name": "Career",     "symbol": "briefcase.fill" },
+    { "name": "Home",       "symbol": "house.fill" },
+    { "name": "Travel",     "symbol": "airplane" },
+    { "name": "Family",     "symbol": "heart.fill" },
+    { "name": "Milestone",  "symbol": "flag.fill" },
+    { "name": "Health",     "symbol": "leaf.fill" },
+    { "name": "Finance",    "symbol": "dollarsign.circle.fill" },
+    { "name": "Personal",   "symbol": "star.fill" }
+  ],
+  "suggestions": [
+    { "label": "Graduated school",      "category": "Education", "symbol": "graduationcap.fill" },
+    { "label": "Started first job",     "category": "Career",    "symbol": "briefcase.fill" },
+    { "label": "Got promoted",          "category": "Career",    "symbol": "arrow.up.forward.circle.fill" },
+    { "label": "Moved to a new home",   "category": "Home",      "symbol": "house.fill" },
+    { "label": "First trip abroad",     "category": "Travel",    "symbol": "airplane" },
+    { "label": "Got married",           "category": "Family",    "symbol": "heart.fill" },
+    { "label": "Ran a long race",       "category": "Health",    "symbol": "figure.run" },
+    { "label": "Adopted a pet",         "category": "Family",    "symbol": "pawprint.fill" },
+    { "label": "Learned to drive",      "category": "Personal",  "symbol": "car.fill" },
+    { "label": "Opened a savings goal", "category": "Finance",   "symbol": "dollarsign.circle.fill" }
+  ]
+}
